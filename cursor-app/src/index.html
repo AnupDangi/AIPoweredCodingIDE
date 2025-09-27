@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Relaxed CSP for Monaco Editor -->
+    <meta 
+      http-equiv="Content-Security-Policy" 
+      content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline' data:; font-src 'self' data:; worker-src 'self' blob:;"
+    />
+    <title>FreeAI IDE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../node_modules/xterm/css/xterm.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h2>🚀 Cursor IDE Clone - Phase 1 (CTRL +L) For AI Assistant </h2>
+            <div class="controls">
+                <input type="text" id="filename" value="test.js" placeholder="filename.js">
+                <button type="button" id="runBtn">▶ Run</button>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <div class="sidebar">
+                <div class="sidebar-header">
+                    <h3>Explorer</h3>
+                    <div class="sidebar-actions">
+                        <button type="button" id="newFileBtn" title="New File">📄</button>
+                        <button type="button" id="newFolderBtn" title="New Folder">📁</button>
+                        <button type="button" id="refreshBtn" title="Refresh Explorer">🔄</button>
+                    </div>
+                </div>
+                <div id="file-explorer" class="file-explorer"></div>
+            </div>
+            
+            <div class="editor-container">
+                <div id="editor"></div>
+                <div class="terminal-panel">
+                    <div class="terminal-header">
+                        <span>Terminal</span>
+                        <div class="terminal-controls">
+                            <button type="button" id="clearBtn" title="Clear Terminal">×</button>
+                            <button type="button" id="newTerminalBtn" title="New Terminal">+</button>
+                        </div>
+                    </div>
+                    <div id="terminal" class="terminal-output"></div>
+                </div>
+            </div>
+            
+            <!-- AI Chat Panel (Visible by default) -->
+            <div id="ai-chat-panel" class="ai-chat-panel">
+                <div class="ai-chat-header">
+                    <h3>🤖 AI Assistant</h3>
+                    <div class="ai-chat-controls">
+                        <button type="button" id="ai-chat-clear" title="Clear Chat History">🗑️</button>
+                        <button type="button" id="ai-chat-close" title="Close Chat (Ctrl+L)">×</button>
+                    </div>
+                </div>
+                <div id="ai-chat-output" class="ai-chat-output">
+                    <div class="ai-chat-welcome">
+                        <p>👋 Welcome! Ask me to help with your code.</p>
+                        <p>Examples:</p>
+                        <ul>
+                            <li>"Create a Python hello world"</li>
+                            <li>"Fix this JavaScript function"</li>
+                            <li>"Add error handling to this code"</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ai-chat-input-container">
+                    <textarea id="ai-chat-input" placeholder="Ask me anything about your code..." rows="3"></textarea>
+                    <button type="button" id="ai-chat-send" title="Send (Ctrl+Enter)">Send</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- XTerm.js Loader -->
+    <script>
+        // Load xterm from the correct path
+        (function() {
+            const script = document.createElement('script');
+            script.onerror = function() {
+                console.warn('XTerm.js not found, using fallback terminal');
+                window.Terminal = null;
+            };
+            script.src = '../node_modules/xterm/lib/xterm.js';
+            document.head.appendChild(script);
+        })();
+    </script>
+    
+    <!-- Monaco Loader -->
+    <script>
+        var require = { paths: { vs: '../node_modules/monaco-editor/min/vs' } };
+    </script>
+    <script src="../node_modules/monaco-editor/min/vs/loader.js"></script>
+    <script src="renderer.js"></script>
+</body>
+</html>

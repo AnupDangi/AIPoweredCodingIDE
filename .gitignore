@@ -1,0 +1,26 @@
+node_modules/
+
+# Electron cache and user data
+cursor-app/.electron-data/
+cursor-app/app-data/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+ai-processing/venv/
+venv/
+
+ai-processing/.env
+
+cursor-app/.env

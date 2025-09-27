@@ -1,0 +1,679 @@
+2025-08-23 15:14:44,657 - INFO - AI Backend initialized - Session: 20250823_151444
+2025-08-23 15:14:56,327 - INFO - AI Backend initialized - Session: 20250823_151456
+2025-08-23 15:14:56,327 - INFO - Processing chat request: write a simple hello world in python...
+2025-08-23 15:14:57,340 - INFO - Chat request processed successfully
+2025-08-23 15:18:44,062 - INFO - AI Backend initialized - Session: 20250823_151844
+2025-08-23 15:19:04,672 - INFO - AI Backend initialized - Session: 20250823_151904
+2025-08-23 15:19:04,672 - INFO - Processing chat request: hello...
+2025-08-23 15:19:05,827 - INFO - Chat request processed successfully
+2025-08-23 15:22:56,792 - INFO - AI Backend initialized - Session: 20250823_152256
+2025-08-23 15:23:12,768 - INFO - AI Backend initialized - Session: 20250823_152312
+2025-08-23 15:23:12,768 - INFO - Processing chat request: write a simple hello world in python...
+2025-08-23 15:23:16,205 - INFO - Chat request processed successfully
+2025-08-23 15:27:24,021 - INFO - AI Backend initialized - Session: 20250823_152724
+2025-08-23 15:27:24,022 - INFO - Processing chat request: hello...
+2025-08-23 15:27:25,361 - INFO - Chat request processed successfully
+2025-08-23 15:35:31,143 - INFO - AI Backend initialized - Session: 20250823_153531
+2025-08-23 15:35:31,143 - INFO - Processing chat request: hello......
+2025-08-23 15:35:32,278 - INFO - Chat request processed successfully
+2025-08-23 15:36:03,744 - INFO - AI Backend initialized - Session: 20250823_153603
+2025-08-23 15:36:03,744 - INFO - Processing chat request: write a function to add two numbers...
+2025-08-23 15:36:04,860 - INFO - Chat request processed successfully
+2025-08-23 15:36:21,898 - INFO - AI Backend initialized - Session: 20250823_153621
+2025-08-23 15:36:21,898 - INFO - Processing chat request: what is the difference between let and var in Java...
+2025-08-23 15:36:38,398 - ERROR - API call failed: Network error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-08-23 15:40:12,686 - INFO - AI Backend initialized - Session: 20250823_154012
+2025-08-23 15:55:24,446 - INFO - AI Backend initialized - Session: 20250823_155524
+2025-08-23 15:55:24,446 - INFO - Processing chat request: hello...
+2025-08-23 15:55:25,282 - INFO - Chat request processed successfully
+2025-08-23 15:55:41,302 - INFO - AI Backend initialized - Session: 20250823_155541
+2025-08-23 15:55:41,302 - INFO - Processing chat request: create a new file with a calculator function...
+2025-08-23 15:55:44,403 - INFO - Chat request processed successfully
+2025-08-23 15:56:56,676 - INFO - AI Backend initialized - Session: 20250823_155656
+2025-08-23 15:57:42,235 - INFO - AI Backend initialized - Session: 20250823_155742
+2025-08-23 15:57:42,236 - INFO - Processing chat request: hello...
+2025-08-23 15:57:44,586 - INFO - Chat request processed successfully
+2025-08-23 15:58:51,712 - INFO - AI Backend initialized - Session: 20250823_155851
+2025-08-23 15:58:51,712 - INFO - Processing chat request: write a python script to add two numbers...
+2025-08-23 15:58:52,468 - INFO - Chat request processed successfully
+2025-08-23 16:04:30,260 - INFO - AI Backend initialized - Session: 20250823_160430
+2025-08-23 16:04:30,260 - INFO - Processing chat request: hello which model are you??...
+2025-08-23 16:04:33,426 - INFO - Chat request processed successfully
+2025-08-23 16:04:51,600 - INFO - AI Backend initialized - Session: 20250823_160451
+2025-08-23 16:04:51,600 - INFO - Processing chat request: okay what is dijkstra's algorithm??...
+2025-08-23 16:04:54,780 - INFO - Chat request processed successfully
+2025-08-23 16:13:16,909 - INFO - AI Backend initialized - Session: 20250823_161316
+2025-08-23 16:13:16,910 - INFO - Processing chat request: write a code in rust to add two numbers by user in...
+2025-08-23 16:13:16,910 - INFO - Starting two-stage LLM processing - Session: 20250823_161316
+2025-08-23 16:13:16,910 - INFO - User prompt: 'write a code in rust to add two numbers by user input'
+2025-08-23 16:13:16,911 - INFO - Code length: 35 chars, Active file: test.js
+2025-08-23 16:13:16,911 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:13:16,911 - INFO - Processing user input to determine intent...
+2025-08-23 16:13:16,913 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:13:16,913 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:13:16,913 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:13:16,913 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:13:19,639 - INFO - API request completed in 2.73 seconds
+2025-08-23 16:13:19,639 - INFO - API call successful, response length: 788 chars
+2025-08-23 16:13:19,641 - INFO - Stage 1 completed successfully
+2025-08-23 16:13:19,641 - INFO - Code block extracted, suggested filename: ai_generated.txt
+2025-08-23 16:13:19,641 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:13:19,641 - INFO - Chat request processed successfully
+2025-08-23 16:13:51,158 - INFO - Starting two-stage LLM processing - Session: 20250823_161351
+2025-08-23 16:13:51,158 - INFO - User prompt: 'hello'
+2025-08-23 16:13:51,159 - INFO - Code length: 0 chars, Active file: untitled
+2025-08-23 16:13:51,159 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:13:51,159 - INFO - Processing user input to determine intent...
+2025-08-23 16:13:51,159 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 16:13:51,159 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:13:51,159 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:13:51,159 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:13:52,478 - INFO - API request completed in 1.32 seconds
+2025-08-23 16:13:52,478 - INFO - API call successful, response length: 106 chars
+2025-08-23 16:13:52,480 - INFO - Stage 1 completed successfully
+2025-08-23 16:13:52,481 - INFO - No code blocks found in response
+2025-08-23 16:13:52,481 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:14:11,555 - INFO - Starting two-stage LLM processing - Session: 20250823_161411
+2025-08-23 16:14:11,555 - INFO - User prompt: 'write a function to add two numbers'
+2025-08-23 16:14:11,555 - INFO - Code length: 0 chars, Active file: untitled
+2025-08-23 16:14:11,556 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:14:11,556 - INFO - Processing user input to determine intent...
+2025-08-23 16:14:11,558 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:14:11,558 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:14:11,558 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:14:11,559 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:14:12,608 - INFO - API request completed in 1.05 seconds
+2025-08-23 16:14:12,609 - INFO - API call successful, response length: 532 chars
+2025-08-23 16:14:12,614 - INFO - Stage 1 completed successfully
+2025-08-23 16:14:12,615 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 16:14:12,616 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:14:31,196 - INFO - AI Backend initialized - Session: 20250823_161431
+2025-08-23 16:14:31,196 - INFO - Processing chat request: use std::io;
+
+fn main() {
+    let mut num1 = Strin...
+2025-08-23 16:14:31,196 - INFO - Starting two-stage LLM processing - Session: 20250823_161431
+2025-08-23 16:14:31,196 - INFO - User prompt: 'use std::io;
+
+fn main() {
+    let mut num1 = String::new();
+    let mut num2 = String::new();
+
+    p...'
+2025-08-23 16:14:31,196 - INFO - Code length: 541 chars, Active file: ai-processing/ai_generated.txt
+2025-08-23 16:14:31,197 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:14:31,197 - INFO - Processing user input to determine intent...
+2025-08-23 16:14:31,200 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-08-23 16:14:31,200 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:14:31,200 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:14:31,201 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:14:32,080 - INFO - Starting two-stage LLM processing - Session: 20250823_161432
+2025-08-23 16:14:32,080 - INFO - User prompt: 'create a new file with a calculator function'
+2025-08-23 16:14:32,080 - INFO - Code length: 0 chars, Active file: untitled
+2025-08-23 16:14:32,080 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:14:32,081 - INFO - Processing user input to determine intent...
+2025-08-23 16:14:32,083 - INFO - Intent analysis complete: Operation type='create', Needs second stage=True
+2025-08-23 16:14:32,083 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:14:32,083 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:14:32,083 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:14:32,129 - INFO - API request completed in 0.93 seconds
+2025-08-23 16:14:32,129 - INFO - API call successful, response length: 822 chars
+2025-08-23 16:14:32,134 - INFO - Stage 1 completed successfully
+2025-08-23 16:14:32,135 - INFO - Code block extracted, suggested filename: ai_generated.txt
+2025-08-23 16:14:32,135 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:14:32,135 - INFO - Chat request processed successfully
+2025-08-23 16:14:33,043 - INFO - API request completed in 0.96 seconds
+2025-08-23 16:14:33,045 - INFO - API call successful, response length: 1146 chars
+2025-08-23 16:14:33,049 - INFO - Stage 1 completed successfully
+2025-08-23 16:14:33,050 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 16:14:33,051 - INFO - Starting Stage 2: File operations formatting
+2025-08-23 16:14:33,052 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:14:33,052 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:14:34,149 - INFO - API request completed in 1.10 seconds
+2025-08-23 16:14:34,149 - INFO - API call successful, response length: 1133 chars
+2025-08-23 16:14:34,150 - INFO - Parsing Stage 2 response for file operations
+2025-08-23 16:14:34,151 - ERROR - Failed to parse Stage 2 JSON: Unterminated string starting at: line 8 column 18 (char 224)
+2025-08-23 16:16:49,684 - INFO - AI Backend initialized - Session: 20250823_161649
+2025-08-23 16:21:28,731 - INFO - Starting two-stage LLM processing - Session: 20250823_162128
+2025-08-23 16:21:28,732 - INFO - User prompt: 'write a hello world program in rust'
+2025-08-23 16:21:28,732 - INFO - Code length: 0 chars, Active file: untitled
+2025-08-23 16:21:28,732 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:21:28,732 - INFO - Processing user input to determine intent...
+2025-08-23 16:21:28,734 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:21:28,734 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:21:28,734 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:21:28,734 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:21:30,349 - INFO - API request completed in 1.61 seconds
+2025-08-23 16:21:30,350 - INFO - API call successful, response length: 359 chars
+2025-08-23 16:21:30,351 - INFO - Stage 1 completed successfully
+2025-08-23 16:21:30,354 - INFO - Code block extracted, suggested filename: ai_generated.rs
+2025-08-23 16:21:30,354 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:21:50,847 - INFO - Starting two-stage LLM processing - Session: 20250823_162150
+2025-08-23 16:21:50,848 - INFO - User prompt: 'create a simple Java class'
+2025-08-23 16:21:50,848 - INFO - Code length: 0 chars, Active file: untitled
+2025-08-23 16:21:50,848 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:21:50,848 - INFO - Processing user input to determine intent...
+2025-08-23 16:21:50,849 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:21:50,849 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:21:50,850 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:21:50,850 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:21:52,021 - INFO - API request completed in 1.17 seconds
+2025-08-23 16:21:52,022 - INFO - API call successful, response length: 433 chars
+2025-08-23 16:21:52,023 - INFO - Stage 1 completed successfully
+2025-08-23 16:21:52,031 - INFO - Code block extracted, suggested filename: ai_generated.java
+2025-08-23 16:21:52,031 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:29:01,032 - INFO - Starting two-stage LLM processing - Session: 20250823_162901
+2025-08-23 16:29:01,032 - INFO - User prompt: 'hello'
+2025-08-23 16:29:01,034 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 16:29:01,034 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:29:01,034 - INFO - Processing user input to determine intent...
+2025-08-23 16:29:01,035 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:29:01,035 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:29:01,035 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:29:01,035 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:29:01,853 - INFO - API request completed in 0.82 seconds
+2025-08-23 16:29:01,854 - INFO - API call successful, response length: 495 chars
+2025-08-23 16:29:01,860 - INFO - Stage 1 completed successfully
+2025-08-23 16:29:01,871 - INFO - Code block extracted, suggested filename: ai_generated.js
+2025-08-23 16:29:01,873 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:29:17,448 - INFO - Starting two-stage LLM processing - Session: 20250823_162917
+2025-08-23 16:29:17,448 - INFO - User prompt: 'What can you teach me??'
+2025-08-23 16:29:17,448 - INFO - Code length: 32 chars, Active file: ai-processing/ai_generated.js
+2025-08-23 16:29:17,449 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:29:17,449 - INFO - Processing user input to determine intent...
+2025-08-23 16:29:17,450 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:29:17,450 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:29:17,450 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:29:17,450 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:29:18,751 - INFO - API request completed in 1.30 seconds
+2025-08-23 16:29:18,752 - INFO - API call successful, response length: 1218 chars
+2025-08-23 16:29:18,757 - INFO - Stage 1 completed successfully
+2025-08-23 16:29:18,757 - INFO - No code blocks found in response
+2025-08-23 16:29:18,758 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:29:51,703 - INFO - Starting two-stage LLM processing - Session: 20250823_162951
+2025-08-23 16:29:51,704 - INFO - User prompt: 'okay write a code in rust to add three numbs by users input'
+2025-08-23 16:29:51,704 - INFO - Code length: 32 chars, Active file: ai-processing/ai_generated.js
+2025-08-23 16:29:51,704 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:29:51,704 - INFO - Processing user input to determine intent...
+2025-08-23 16:29:51,705 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:29:51,705 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:29:51,705 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:29:51,705 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:29:54,852 - INFO - API request completed in 3.15 seconds
+2025-08-23 16:29:54,853 - INFO - API call successful, response length: 1293 chars
+2025-08-23 16:29:54,858 - INFO - Stage 1 completed successfully
+2025-08-23 16:29:54,871 - INFO - Code block extracted, suggested filename: ai_generated.rs
+2025-08-23 16:29:54,871 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:30:18,359 - INFO - Starting two-stage LLM processing - Session: 20250823_163018
+2025-08-23 16:30:18,359 - INFO - User prompt: 'hello,What should i learn??'
+2025-08-23 16:30:18,361 - INFO - Code length: 772 chars, Active file: ai-processing/ai_generated.rs
+2025-08-23 16:30:18,361 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:30:18,361 - INFO - Processing user input to determine intent...
+2025-08-23 16:30:18,361 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:30:18,361 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:30:18,361 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:30:18,362 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:30:19,787 - INFO - API request completed in 1.42 seconds
+2025-08-23 16:30:19,788 - INFO - API call successful, response length: 1521 chars
+2025-08-23 16:30:19,789 - INFO - Stage 1 completed successfully
+2025-08-23 16:30:19,789 - INFO - No code blocks found in response
+2025-08-23 16:30:19,789 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:30:35,605 - INFO - Starting two-stage LLM processing - Session: 20250823_163035
+2025-08-23 16:30:35,605 - INFO - User prompt: 'teach me about dijkstras algo'
+2025-08-23 16:30:35,605 - INFO - Code length: 772 chars, Active file: ai-processing/ai_generated.rs
+2025-08-23 16:30:35,605 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:30:35,605 - INFO - Processing user input to determine intent...
+2025-08-23 16:30:35,607 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 16:30:35,607 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:30:35,607 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:30:35,607 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:30:37,959 - INFO - API request completed in 2.35 seconds
+2025-08-23 16:30:37,960 - INFO - API call successful, response length: 4272 chars
+2025-08-23 16:30:37,962 - INFO - Stage 1 completed successfully
+2025-08-23 16:30:37,967 - INFO - Code block extracted, suggested filename: ai_generated.rs
+2025-08-23 16:30:37,967 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:53:37,244 - INFO - Starting two-stage LLM processing - Session: 20250823_165337
+2025-08-23 16:53:37,244 - INFO - User prompt: 'hello'
+2025-08-23 16:53:37,244 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 16:53:37,245 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:53:37,245 - INFO - Processing user input to determine intent...
+2025-08-23 16:53:37,245 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 16:53:37,245 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:53:37,245 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:53:37,245 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:53:37,840 - INFO - API request completed in 0.59 seconds
+2025-08-23 16:53:37,840 - INFO - API call successful, response length: 116 chars
+2025-08-23 16:53:37,845 - INFO - Stage 1 completed successfully
+2025-08-23 16:53:37,846 - INFO - No code blocks found in response
+2025-08-23 16:53:37,847 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:53:44,341 - INFO - Starting two-stage LLM processing - Session: 20250823_165344
+2025-08-23 16:53:44,341 - INFO - User prompt: 'What is the sales ??'
+2025-08-23 16:53:44,341 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 16:53:44,341 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:53:44,341 - INFO - Processing user input to determine intent...
+2025-08-23 16:53:44,344 - INFO - Intent analysis complete: Operation type='concept_explanation', Needs second stage=False
+2025-08-23 16:53:44,344 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:53:44,344 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:53:44,344 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:53:46,309 - INFO - API request completed in 1.96 seconds
+2025-08-23 16:53:46,311 - INFO - API call successful, response length: 601 chars
+2025-08-23 16:53:46,312 - INFO - Stage 1 completed successfully
+2025-08-23 16:53:46,312 - INFO - No code blocks found in response
+2025-08-23 16:53:46,313 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 16:54:18,975 - INFO - Starting two-stage LLM processing - Session: 20250823_165418
+2025-08-23 16:54:18,975 - INFO - User prompt: 'I want you to write code in python to add two numbers based on user's input'
+2025-08-23 16:54:18,975 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 16:54:18,975 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 16:54:18,975 - INFO - Processing user input to determine intent...
+2025-08-23 16:54:18,976 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-08-23 16:54:18,976 - INFO - Starting Stage 1: First LLM call
+2025-08-23 16:54:18,976 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 16:54:18,976 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 16:54:19,868 - INFO - API request completed in 0.89 seconds
+2025-08-23 16:54:19,869 - INFO - API call successful, response length: 628 chars
+2025-08-23 16:54:19,874 - INFO - Stage 1 completed successfully
+2025-08-23 16:54:19,875 - INFO - Detected language from response text: python -> .py
+2025-08-23 16:54:19,876 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 16:54:19,876 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 17:15:33,558 - INFO - AI Backend initialized - Session: 20250823_171533
+2025-08-23 17:35:47,402 - INFO - AI Backend initialized - Session: 20250823_173547
+2025-08-23 17:44:41,870 - INFO - Starting two-stage LLM processing - Session: 20250823_174441
+2025-08-23 17:44:41,870 - INFO - User prompt: 'hello'
+2025-08-23 17:44:41,870 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 17:44:41,870 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 17:44:41,870 - INFO - Processing user input to determine intent...
+2025-08-23 17:44:41,870 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 17:44:41,870 - INFO - Starting Stage 1: First LLM call
+2025-08-23 17:44:41,870 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 17:44:41,870 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 17:44:42,468 - INFO - API request completed in 0.60 seconds
+2025-08-23 17:44:42,472 - INFO - API call successful, response length: 116 chars
+2025-08-23 17:44:42,477 - INFO - Stage 1 completed successfully
+2025-08-23 17:44:42,478 - INFO - No code blocks found in response
+2025-08-23 17:44:42,479 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 18:10:16,979 - INFO - Starting two-stage LLM processing - Session: 20250823_181016
+2025-08-23 18:10:16,980 - INFO - User prompt: 'hello'
+2025-08-23 18:10:16,980 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 18:10:16,980 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 18:10:16,980 - INFO - Processing user input to determine intent...
+2025-08-23 18:10:16,980 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 18:10:16,980 - INFO - Starting Stage 1: First LLM call
+2025-08-23 18:10:16,980 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 18:10:16,980 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 18:10:17,526 - INFO - API request completed in 0.55 seconds
+2025-08-23 18:10:17,526 - INFO - API call successful, response length: 116 chars
+2025-08-23 18:10:17,529 - INFO - Stage 1 completed successfully
+2025-08-23 18:10:17,530 - INFO - No code blocks found in response
+2025-08-23 18:10:17,530 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 18:17:59,415 - INFO - Starting two-stage LLM processing - Session: 20250823_181759
+2025-08-23 18:17:59,416 - INFO - User prompt: 'hello'
+2025-08-23 18:17:59,416 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 18:17:59,416 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 18:17:59,416 - INFO - Processing user input to determine intent...
+2025-08-23 18:17:59,416 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 18:17:59,416 - INFO - Starting Stage 1: First LLM call
+2025-08-23 18:17:59,416 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 18:17:59,416 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 18:17:59,946 - INFO - API request completed in 0.53 seconds
+2025-08-23 18:17:59,946 - INFO - API call successful, response length: 116 chars
+2025-08-23 18:17:59,947 - INFO - Stage 1 completed successfully
+2025-08-23 18:17:59,947 - INFO - No code blocks found in response
+2025-08-23 18:17:59,947 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 18:18:26,885 - INFO - Starting two-stage LLM processing - Session: 20250823_181826
+2025-08-23 18:18:26,885 - INFO - User prompt: 'What is dijkstra's algo write in python and tell me steps to test give complete code'
+2025-08-23 18:18:26,885 - INFO - Code length: 156 chars, Active file: test.js
+2025-08-23 18:18:26,885 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 18:18:26,885 - INFO - Processing user input to determine intent...
+2025-08-23 18:18:26,888 - INFO - Intent analysis complete: Operation type='concept_explanation', Needs second stage=False
+2025-08-23 18:18:26,888 - INFO - Starting Stage 1: First LLM call
+2025-08-23 18:18:26,888 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 18:18:26,888 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 18:18:31,234 - INFO - API request completed in 4.35 seconds
+2025-08-23 18:18:31,235 - INFO - API call successful, response length: 2184 chars
+2025-08-23 18:18:31,235 - INFO - Stage 1 completed successfully
+2025-08-23 18:18:31,236 - INFO - Detected language from response text: python -> .py
+2025-08-23 18:18:31,236 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 18:18:31,236 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 21:51:46,748 - INFO - AI Backend initialized - Session: 20250823_215146
+2025-08-23 21:53:30,919 - INFO - Starting two-stage LLM processing - Session: 20250823_215330
+2025-08-23 21:53:30,919 - INFO - User prompt: 'hello'
+2025-08-23 21:53:30,919 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-23 21:53:30,919 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 21:53:30,919 - INFO - Processing user input to determine intent...
+2025-08-23 21:53:30,919 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 21:53:30,919 - INFO - Starting Stage 1: First LLM call
+2025-08-23 21:53:30,919 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 21:53:30,919 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 21:53:31,720 - INFO - API request completed in 0.80 seconds
+2025-08-23 21:53:31,720 - INFO - API call successful, response length: 62 chars
+2025-08-23 21:53:31,720 - INFO - Stage 1 completed successfully
+2025-08-23 21:53:31,720 - INFO - No code blocks found in response
+2025-08-23 21:53:31,720 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 21:59:02,504 - INFO - Starting two-stage LLM processing - Session: 20250823_215902
+2025-08-23 21:59:02,504 - INFO - User prompt: 'I want to learn about Machine learning and write a simple machine learning algorithm code in a file'
+2025-08-23 21:59:02,504 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-23 21:59:02,504 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 21:59:02,504 - INFO - Processing user input to determine intent...
+2025-08-23 21:59:02,504 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 21:59:02,504 - INFO - Starting Stage 1: First LLM call
+2025-08-23 21:59:02,504 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 21:59:02,504 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 21:59:04,591 - INFO - API request completed in 2.09 seconds
+2025-08-23 21:59:04,605 - INFO - API call successful, response length: 2429 chars
+2025-08-23 21:59:04,607 - INFO - Stage 1 completed successfully
+2025-08-23 21:59:04,607 - INFO - Detected language from response text: python -> .py
+2025-08-23 21:59:04,607 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 21:59:04,607 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 22:01:01,576 - INFO - Starting two-stage LLM processing - Session: 20250823_220101
+2025-08-23 22:01:01,576 - INFO - User prompt: 'write a code to same code in python 
+
+const brain = require('brain.js');
+
+// Define the XOR gate dat...'
+2025-08-23 22:01:01,576 - INFO - Code length: 1012 chars, Active file: ai-processing/ai_generated.py
+2025-08-23 22:01:01,576 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 22:01:01,576 - INFO - Processing user input to determine intent...
+2025-08-23 22:01:01,576 - INFO - Intent analysis complete: Operation type='create', Needs second stage=True
+2025-08-23 22:01:01,576 - INFO - Starting Stage 1: First LLM call
+2025-08-23 22:01:01,576 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 22:01:01,576 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 22:01:02,948 - INFO - API request completed in 1.37 seconds
+2025-08-23 22:01:02,948 - INFO - API call successful, response length: 1499 chars
+2025-08-23 22:01:02,948 - INFO - Stage 1 completed successfully
+2025-08-23 22:01:02,948 - INFO - Detected language from response text: python -> .py
+2025-08-23 22:01:02,948 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-23 22:01:02,948 - INFO - Starting Stage 2: File operations formatting
+2025-08-23 22:01:02,948 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 22:01:02,948 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 22:01:04,304 - INFO - API request completed in 1.36 seconds
+2025-08-23 22:01:04,304 - INFO - API call successful, response length: 1766 chars
+2025-08-23 22:01:04,304 - INFO - Parsing Stage 2 response for file operations
+2025-08-23 22:01:04,304 - ERROR - Failed to parse Stage 2 JSON: Expecting ',' delimiter: line 8 column 20 (char 238)
+2025-08-23 22:20:22,428 - INFO - AI Backend initialized - Session: 20250823_222022
+2025-08-23 22:21:22,923 - INFO - Starting two-stage LLM processing - Session: 20250823_222122
+2025-08-23 22:21:22,923 - INFO - User prompt: 'hello'
+2025-08-23 22:21:22,923 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-23 22:21:22,924 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 22:21:22,924 - INFO - Processing user input to determine intent...
+2025-08-23 22:21:22,924 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 22:21:22,924 - INFO - Starting Stage 1: First LLM call
+2025-08-23 22:21:22,924 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 22:21:22,924 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 22:21:23,432 - INFO - API request completed in 0.51 seconds
+2025-08-23 22:21:23,432 - INFO - API call successful, response length: 62 chars
+2025-08-23 22:21:23,432 - INFO - Stage 1 completed successfully
+2025-08-23 22:21:23,432 - INFO - No code blocks found in response
+2025-08-23 22:21:23,432 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 22:21:31,170 - INFO - Starting two-stage LLM processing - Session: 20250823_222131
+2025-08-23 22:21:31,170 - INFO - User prompt: 'I want to build a todo app'
+2025-08-23 22:21:31,170 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-23 22:21:31,170 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 22:21:31,170 - INFO - Processing user input to determine intent...
+2025-08-23 22:21:31,170 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-23 22:21:31,170 - INFO - Starting Stage 1: First LLM call
+2025-08-23 22:21:31,170 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 22:21:31,170 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 22:21:33,745 - INFO - API request completed in 2.58 seconds
+2025-08-23 22:21:33,745 - INFO - API call successful, response length: 4095 chars
+2025-08-23 22:21:33,753 - INFO - Stage 1 completed successfully
+2025-08-23 22:21:33,754 - INFO - Detected language from response text: javascript -> .js
+2025-08-23 22:21:33,754 - INFO - Code block extracted, suggested filename: ai_generated.js
+2025-08-23 22:21:33,754 - INFO - Two-stage processing complete - simple response returned
+2025-08-23 22:29:56,385 - INFO - Starting two-stage LLM processing - Session: 20250823_222956
+2025-08-23 22:29:56,385 - INFO - User prompt: 'Hello'
+2025-08-23 22:29:56,385 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-23 22:29:56,385 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-23 22:29:56,385 - INFO - Processing user input to determine intent...
+2025-08-23 22:29:56,385 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-23 22:29:56,385 - INFO - Starting Stage 1: First LLM call
+2025-08-23 22:29:56,385 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-23 22:29:56,385 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-23 22:29:56,895 - INFO - API request completed in 0.51 seconds
+2025-08-23 22:29:56,895 - INFO - API call successful, response length: 62 chars
+2025-08-23 22:29:56,895 - INFO - Stage 1 completed successfully
+2025-08-23 22:29:56,895 - INFO - No code blocks found in response
+2025-08-23 22:29:56,895 - INFO - Two-stage processing complete - simple response returned
+2025-08-25 22:02:04,951 - INFO - Starting two-stage LLM processing - Session: 20250825_220204
+2025-08-25 22:02:04,951 - INFO - User prompt: 'hello'
+2025-08-25 22:02:04,951 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-25 22:02:04,951 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-25 22:02:04,951 - INFO - Processing user input to determine intent...
+2025-08-25 22:02:04,951 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-25 22:02:04,951 - INFO - Starting Stage 1: First LLM call
+2025-08-25 22:02:04,951 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-25 22:02:04,951 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-25 22:02:05,625 - INFO - API request completed in 0.67 seconds
+2025-08-25 22:02:05,625 - INFO - API call successful, response length: 62 chars
+2025-08-25 22:02:05,634 - INFO - Stage 1 completed successfully
+2025-08-25 22:02:05,634 - INFO - No code blocks found in response
+2025-08-25 22:02:05,638 - INFO - Two-stage processing complete - simple response returned
+2025-08-25 22:02:15,604 - INFO - Starting two-stage LLM processing - Session: 20250825_220215
+2025-08-25 22:02:15,604 - INFO - User prompt: 'write a code in python for hello world'
+2025-08-25 22:02:15,604 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-25 22:02:15,606 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-25 22:02:15,606 - INFO - Processing user input to determine intent...
+2025-08-25 22:02:15,606 - INFO - Intent analysis complete: Operation type='casual_conversation', Needs second stage=False
+2025-08-25 22:02:15,606 - INFO - Starting Stage 1: First LLM call
+2025-08-25 22:02:15,606 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-25 22:02:15,606 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-25 22:02:16,286 - INFO - API request completed in 0.68 seconds
+2025-08-25 22:02:16,286 - INFO - API call successful, response length: 338 chars
+2025-08-25 22:02:16,289 - INFO - Stage 1 completed successfully
+2025-08-25 22:02:16,291 - INFO - Detected language from response text: python -> .py
+2025-08-25 22:02:16,291 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-25 22:02:16,291 - INFO - Two-stage processing complete - simple response returned
+2025-08-25 22:03:05,849 - INFO - Starting two-stage LLM processing - Session: 20250825_220305
+2025-08-25 22:03:05,849 - INFO - User prompt: 'write a python code for dijkstras algo'
+2025-08-25 22:03:05,849 - INFO - Code length: 22 chars, Active file: ai-processing/ai_generated.py
+2025-08-25 22:03:05,849 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-25 22:03:05,849 - INFO - Processing user input to determine intent...
+2025-08-25 22:03:05,853 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-08-25 22:03:05,853 - INFO - Starting Stage 1: First LLM call
+2025-08-25 22:03:05,853 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-25 22:03:05,853 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-25 22:03:07,120 - INFO - API request completed in 1.27 seconds
+2025-08-25 22:03:07,123 - INFO - API call successful, response length: 1779 chars
+2025-08-25 22:03:07,128 - INFO - Stage 1 completed successfully
+2025-08-25 22:03:07,129 - INFO - Detected language from response text: python -> .py
+2025-08-25 22:03:07,130 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-25 22:03:07,130 - INFO - Two-stage processing complete - simple response returned
+2025-08-26 00:17:15,565 - INFO - AI Backend initialized - Session: 20250826_001715
+2025-08-26 00:18:33,102 - INFO - Starting two-stage LLM processing - Session: 20250826_001833
+2025-08-26 00:18:33,102 - INFO - User prompt: 'write a python code to reverse a string'
+2025-08-26 00:18:33,102 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-26 00:18:33,102 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-26 00:18:33,102 - INFO - Processing user input to determine intent...
+2025-08-26 00:18:33,105 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-26 00:18:33,105 - INFO - Starting Stage 1: First LLM call
+2025-08-26 00:18:33,105 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-26 00:18:33,105 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-26 00:18:33,987 - INFO - API request completed in 0.88 seconds
+2025-08-26 00:18:33,988 - INFO - API call successful, response length: 728 chars
+2025-08-26 00:18:33,991 - INFO - Stage 1 completed successfully
+2025-08-26 00:18:33,991 - INFO - Detected language from response text: python -> .py
+2025-08-26 00:18:33,991 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-26 00:18:33,992 - INFO - Two-stage processing complete - simple response returned
+2025-08-26 00:20:07,530 - INFO - Starting two-stage LLM processing - Session: 20250826_002007
+2025-08-26 00:20:07,530 - INFO - User prompt: 'write a python code for A* algorithm with inputs matrix given already'
+2025-08-26 00:20:07,530 - INFO - Code length: 386 chars, Active file: ai-processing/ai_generated.py
+2025-08-26 00:20:07,530 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-26 00:20:07,530 - INFO - Processing user input to determine intent...
+2025-08-26 00:20:07,532 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-08-26 00:20:07,532 - INFO - Starting Stage 1: First LLM call
+2025-08-26 00:20:07,532 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-26 00:20:07,533 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-26 00:20:09,697 - INFO - API request completed in 2.16 seconds
+2025-08-26 00:20:09,698 - INFO - API call successful, response length: 3438 chars
+2025-08-26 00:20:09,699 - INFO - Stage 1 completed successfully
+2025-08-26 00:20:09,699 - INFO - Detected language from response text: python -> .py
+2025-08-26 00:20:09,699 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-26 00:20:09,699 - INFO - Two-stage processing complete - simple response returned
+2025-08-26 00:21:31,726 - INFO - Starting two-stage LLM processing - Session: 20250826_002131
+2025-08-26 00:21:31,726 - INFO - User prompt: 'delete all the files inside ai-processing folder'
+2025-08-26 00:21:31,726 - INFO - Code length: 3058 chars, Active file: ai-processing/ai_generated.py
+2025-08-26 00:21:31,726 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-26 00:21:31,726 - INFO - Processing user input to determine intent...
+2025-08-26 00:21:31,728 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-26 00:21:31,728 - INFO - Starting Stage 1: First LLM call
+2025-08-26 00:21:31,728 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-26 00:21:31,728 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-26 00:21:32,865 - INFO - API request completed in 1.14 seconds
+2025-08-26 00:21:32,866 - INFO - API call successful, response length: 633 chars
+2025-08-26 00:21:32,871 - INFO - Stage 1 completed successfully
+2025-08-26 00:21:32,872 - INFO - No code blocks found in response
+2025-08-26 00:21:32,872 - INFO - Two-stage processing complete - simple response returned
+2025-08-31 20:56:37,900 - INFO - AI Backend initialized - Session: 20250831_205637
+2025-08-31 21:01:20,495 - INFO - Starting two-stage LLM processing - Session: 20250831_210120
+2025-08-31 21:01:20,495 - INFO - User prompt: 'write a python code to add two numbers'
+2025-08-31 21:01:20,495 - INFO - Code length: 3058 chars, Active file: ai-processing/ai_generated.py
+2025-08-31 21:01:20,495 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-31 21:01:20,495 - INFO - Processing user input to determine intent...
+2025-08-31 21:01:20,498 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-31 21:01:20,498 - INFO - Starting Stage 1: First LLM call
+2025-08-31 21:01:20,498 - INFO - Starting API call to Groq with model: llama3-70b-8192
+2025-08-31 21:01:20,498 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-31 21:01:20,699 - INFO - API request completed in 0.20 seconds
+2025-08-31 21:01:20,701 - ERROR - API Error: 400 - {"error":{"message":"The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.","type":"invalid_request_error","code":"model_decommissioned"}}
+
+2025-08-31 21:01:20,702 - ERROR - Stage 1 failed: API Error: 400 - {"error":{"message":"The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.","type":"invalid_request_error","code":"model_decommissioned"}}
+
+2025-08-31 21:03:06,121 - INFO - AI Backend initialized - Session: 20250831_210306
+2025-08-31 21:03:47,630 - INFO - Starting two-stage LLM processing - Session: 20250831_210347
+2025-08-31 21:03:47,630 - INFO - User prompt: 'write a python code to add two numbers'
+2025-08-31 21:03:47,630 - INFO - Code length: 161 chars, Active file: test.js
+2025-08-31 21:03:47,630 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-31 21:03:47,630 - INFO - Processing user input to determine intent...
+2025-08-31 21:03:47,632 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-31 21:03:47,632 - INFO - Starting Stage 1: First LLM call
+2025-08-31 21:03:47,633 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-08-31 21:03:47,633 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-31 21:03:48,267 - INFO - API request completed in 0.63 seconds
+2025-08-31 21:03:48,267 - INFO - API call successful, response length: 575 chars
+2025-08-31 21:03:48,270 - INFO - Stage 1 completed successfully
+2025-08-31 21:03:48,270 - INFO - Detected language from response text: python -> .py
+2025-08-31 21:03:48,270 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-31 21:03:48,270 - INFO - Two-stage processing complete - simple response returned
+2025-08-31 21:04:39,765 - INFO - Starting two-stage LLM processing - Session: 20250831_210439
+2025-08-31 21:04:39,765 - INFO - User prompt: 'write a predefined dijkstras algorithm in python with a input matrix given'
+2025-08-31 21:04:39,765 - INFO - Code length: 253 chars, Active file: ai-processing/ai_generated.py
+2025-08-31 21:04:39,765 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-31 21:04:39,765 - INFO - Processing user input to determine intent...
+2025-08-31 21:04:39,768 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-31 21:04:39,768 - INFO - Starting Stage 1: First LLM call
+2025-08-31 21:04:39,768 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-08-31 21:04:39,768 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-31 21:04:42,084 - INFO - API request completed in 2.32 seconds
+2025-08-31 21:04:42,084 - INFO - API call successful, response length: 3822 chars
+2025-08-31 21:04:42,086 - INFO - Stage 1 completed successfully
+2025-08-31 21:04:42,087 - INFO - Detected language from response text: python -> .py
+2025-08-31 21:04:42,087 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-31 21:04:42,087 - INFO - Two-stage processing complete - simple response returned
+2025-08-31 21:08:57,788 - INFO - Starting two-stage LLM processing - Session: 20250831_210857
+2025-08-31 21:08:57,788 - INFO - User prompt: 'Write a python code to add four numbers with user input'
+2025-08-31 21:08:57,788 - INFO - Code length: 2783 chars, Active file: ai-processing/ai_generated.py
+2025-08-31 21:08:57,789 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-31 21:08:57,789 - INFO - Processing user input to determine intent...
+2025-08-31 21:08:57,791 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-31 21:08:57,791 - INFO - Starting Stage 1: First LLM call
+2025-08-31 21:08:57,791 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-08-31 21:08:57,791 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-31 21:08:58,698 - INFO - API request completed in 0.91 seconds
+2025-08-31 21:08:58,698 - INFO - API call successful, response length: 1290 chars
+2025-08-31 21:08:58,699 - INFO - Stage 1 completed successfully
+2025-08-31 21:08:58,699 - INFO - Detected language from response text: python -> .py
+2025-08-31 21:08:58,699 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-31 21:08:58,699 - INFO - Two-stage processing complete - simple response returned
+2025-08-31 22:28:35,476 - INFO - AI Backend initialized - Session: 20250831_222835
+2025-08-31 22:31:31,187 - INFO - Starting two-stage LLM processing - Session: 20250831_223131
+2025-08-31 22:31:31,187 - INFO - User prompt: 'Write a dijkstras algorithm with a input martix given in python'
+2025-08-31 22:31:31,187 - INFO - Code length: 378 chars, Active file: ai-processing/ai_generated.py
+2025-08-31 22:31:31,187 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-08-31 22:31:31,187 - INFO - Processing user input to determine intent...
+2025-08-31 22:31:31,189 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-08-31 22:31:31,190 - INFO - Starting Stage 1: First LLM call
+2025-08-31 22:31:31,190 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-08-31 22:31:31,190 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-08-31 22:31:32,858 - INFO - API request completed in 1.67 seconds
+2025-08-31 22:31:32,858 - INFO - API call successful, response length: 2726 chars
+2025-08-31 22:31:32,860 - INFO - Stage 1 completed successfully
+2025-08-31 22:31:32,860 - INFO - Detected language from response text: python -> .py
+2025-08-31 22:31:32,861 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-08-31 22:31:32,861 - INFO - Two-stage processing complete - simple response returned
+2025-09-01 09:18:25,395 - INFO - AI Backend initialized - Session: 20250901_091825
+2025-09-01 09:18:32,260 - INFO - AI Backend initialized - Session: 20250901_091832
+2025-09-01 09:57:19,017 - INFO - Starting two-stage LLM processing - Session: 20250901_095719
+2025-09-01 09:57:19,018 - INFO - User prompt: 'write a code for prime numbers taking user input'
+2025-09-01 09:57:19,018 - INFO - Code length: 248 chars, Active file: test.js
+2025-09-01 09:57:19,018 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-09-01 09:57:19,018 - INFO - Processing user input to determine intent...
+2025-09-01 09:57:19,021 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-09-01 09:57:19,022 - INFO - Starting Stage 1: First LLM call
+2025-09-01 09:57:19,022 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-09-01 09:57:19,022 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-09-01 09:57:19,541 - INFO - API request completed in 0.52 seconds
+2025-09-01 09:57:19,541 - ERROR - API Error: 429 - {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01jvbqxnffeqg9g4q5g1p2ctyh` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99287, Requested 803. Please try again in 1m17.439999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+2025-09-01 09:57:19,544 - ERROR - Stage 1 failed: API Error: 429 - {"error":{"message":"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01jvbqxnffeqg9g4q5g1p2ctyh` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99287, Requested 803. Please try again in 1m17.439999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+2025-09-01 09:59:27,235 - INFO - AI Backend initialized - Session: 20250901_095927
+2025-09-01 09:59:46,359 - INFO - Starting two-stage LLM processing - Session: 20250901_095946
+2025-09-01 09:59:46,359 - INFO - User prompt: 'write a code for prime numbers taking user input'
+2025-09-01 09:59:46,359 - INFO - Code length: 248 chars, Active file: test.js
+2025-09-01 09:59:46,359 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-09-01 09:59:46,359 - INFO - Processing user input to determine intent...
+2025-09-01 09:59:46,362 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-09-01 09:59:46,362 - INFO - Starting Stage 1: First LLM call
+2025-09-01 09:59:46,362 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-09-01 09:59:46,363 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-09-01 09:59:48,208 - INFO - API request completed in 1.85 seconds
+2025-09-01 09:59:48,210 - INFO - API call successful, response length: 1840 chars
+2025-09-01 09:59:48,214 - INFO - Stage 1 completed successfully
+2025-09-01 09:59:48,215 - INFO - Detected language from response text: javascript -> .js
+2025-09-01 09:59:48,216 - INFO - Code block extracted, suggested filename: ai_generated.js
+2025-09-01 09:59:48,216 - INFO - Two-stage processing complete - simple response returned
+2025-09-01 10:00:42,159 - INFO - Starting two-stage LLM processing - Session: 20250901_100042
+2025-09-01 10:00:42,159 - INFO - User prompt: 'write a code for prime numbers taking user input in python'
+2025-09-01 10:00:42,160 - INFO - Code length: 682 chars, Active file: ai-processing/ai_generated.js
+2025-09-01 10:00:42,160 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-09-01 10:00:42,160 - INFO - Processing user input to determine intent...
+2025-09-01 10:00:42,162 - INFO - Intent analysis complete: Operation type='code_generation', Needs second stage=False
+2025-09-01 10:00:42,162 - INFO - Starting Stage 1: First LLM call
+2025-09-01 10:00:42,162 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-09-01 10:00:42,162 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-09-01 10:00:43,392 - INFO - API request completed in 1.23 seconds
+2025-09-01 10:00:43,393 - INFO - API call successful, response length: 1584 chars
+2025-09-01 10:00:43,397 - INFO - Stage 1 completed successfully
+2025-09-01 10:00:43,399 - INFO - Detected language from response text: python -> .py
+2025-09-01 10:00:43,400 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-09-01 10:00:43,400 - INFO - Two-stage processing complete - simple response returned
+2025-09-01 10:09:32,972 - INFO - AI Backend initialized - Session: 20250901_100932
+2025-09-01 10:16:47,053 - INFO - Starting two-stage LLM processing - Session: 20250901_101647
+2025-09-01 10:16:47,053 - INFO - User prompt: 'Write a python code to add two numbers?'
+2025-09-01 10:16:47,054 - INFO - Code length: 248 chars, Active file: test.js
+2025-09-01 10:16:47,054 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-09-01 10:16:47,054 - INFO - Processing user input to determine intent...
+2025-09-01 10:16:47,060 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-09-01 10:16:47,060 - INFO - Starting Stage 1: First LLM call
+2025-09-01 10:16:47,060 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-09-01 10:16:47,060 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-09-01 10:16:57,552 - INFO - API request completed in 10.49 seconds
+2025-09-01 10:16:57,553 - INFO - API call successful, response length: 672 chars
+2025-09-01 10:16:57,554 - INFO - Stage 1 completed successfully
+2025-09-01 10:16:57,555 - INFO - Detected language from response text: python -> .py
+2025-09-01 10:16:57,555 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-09-01 10:16:57,555 - INFO - Two-stage processing complete - simple response returned
+2025-09-01 10:18:55,478 - INFO - Starting two-stage LLM processing - Session: 20250901_101855
+2025-09-01 10:18:55,478 - INFO - User prompt: 'WRite a dijkstras algorrithm in python with a input matrix given'
+2025-09-01 10:18:55,478 - INFO - Code length: 381 chars, Active file: ai-processing/ai_generated.py
+2025-09-01 10:18:55,478 - INFO - Workspace path: C:\Projects\Cursor\cursor-app\workspace
+2025-09-01 10:18:55,479 - INFO - Processing user input to determine intent...
+2025-09-01 10:18:55,482 - INFO - Intent analysis complete: Operation type='general', Needs second stage=False
+2025-09-01 10:18:55,482 - INFO - Starting Stage 1: First LLM call
+2025-09-01 10:18:55,482 - INFO - Starting API call to Groq with model: llama-3.3-70b-versatile
+2025-09-01 10:18:55,482 - INFO - Making API request to https://api.groq.com/openai/v1/chat/completions
+2025-09-01 10:19:08,572 - INFO - API request completed in 13.09 seconds
+2025-09-01 10:19:08,573 - INFO - API call successful, response length: 3218 chars
+2025-09-01 10:19:08,576 - INFO - Stage 1 completed successfully
+2025-09-01 10:19:08,576 - INFO - Detected language from response text: python -> .py
+2025-09-01 10:19:08,577 - INFO - Code block extracted, suggested filename: ai_generated.py
+2025-09-01 10:19:08,577 - INFO - Two-stage processing complete - simple response returned
